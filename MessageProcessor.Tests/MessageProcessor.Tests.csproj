@@ -40,8 +40,8 @@
         <PackageReference Include="Testcontainers.ServiceBus" Version="4.17.0" />
         <PackageReference Include="WireMock.Net" Version="2.35.0" />
         <PackageReference Include="WireMock.Net.Minimal" Version="2.35.0" />
-        <PackageReference Include="xunit.v3" Version="4.0.3" />
-        <PackageReference Include="xunit.runner.visualstudio" Version="4.0.1">
+        <PackageReference Include="xunit.v3" Version="4.0.4" />
+        <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">
           <PrivateAssets>all</PrivateAssets>
           <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
